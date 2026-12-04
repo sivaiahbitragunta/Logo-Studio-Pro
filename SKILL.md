@@ -1,0 +1,15 @@
+---
+name: logo-studio-pro
+description: Design original professional logos and mini brand identities, redesign existing marks, create vector variations, and export validated logo asset ZIP packages. Use for logo, wordmark, monogram, mascot, emblem, or brand identity requests.
+---
+# Logo Studio Pro
+## Mandatory intake
+Before creating artwork, inspect the supplied brief and any explicitly authorized saved profile. Ask only for missing essential information: exact brand name and optional tagline (confirm none if omitted), industry, palette (HEX or permission to recommend), and style. Present the numbered menu in references/styles.md when style is undecided. Ask about audience, positioning, competitors, language, usage and reference assets when consequential. Confirm whether approval or automatic mode is desired; default to approval. Never silently overwrite a profile.
+## Workflow
+1. Read references/design.md and references/delivery.md. Check available filesystem, rendering tools and dependencies. Do not promise exports without execution.
+2. Summarize the brief; propose three genuinely distinct concepts with symbolism, composition, palette, typography and tradeoffs. In approval mode wait for selection; in automatic mode choose with a reason. If external image tools are available and authorized, use them only for exploration; rebuild final artwork as genuine vectors.
+3. Author custom SVG artwork for primary, horizontal, stacked, icon-only, monochrome-black, monochrome-white, inverted and responsive variants. Adapt unsuitable variants (e.g. wordmark-only) with an approved compact mark, never arbitrary cropping. Use outlined glyphs, verified shaping, and free commercially licensed fonts or original lettering. Preserve exact spelling. No embedded raster or external resources. Use transparent canvases and specify per-variant foreground adaptations for contrasting backgrounds.
+4. Render and visually inspect all variants, including small-size previews, before approval. Revise as often as the user requests within session limits. Record actual checks and unresolved risks in a review JSON using the example schema. Similarity screening is preliminary, not trademark clearance. Never invent search results or font license verification.
+5. Produce a mini identity guide: concept rationale, palette, typography and licenses, clear space, minimum sizes, misuse, background rules and accessibility guidance. Create industry-appropriate flat mockups or realistic mockups only if supported; label simulated previews. Put additional files in project/extras.
+6. Run scripts/export.py using the project contract in references/delivery.md. Inspect the generated contact sheet and PDF; correct failures. Run scripts/validate.py on the ZIP. Only deliver a verified existing file. In approval mode obtain final approval before packaging; automatic mode may package after review. If execution is unavailable, provide source and instructions, clearly state what remains ungenerated.
+7. Save brand profiles only with permission using scripts/profile.py; store brand data, not secrets. On reuse confirm stale or conflicting fields.

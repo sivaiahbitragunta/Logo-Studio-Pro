@@ -1,0 +1,9 @@
+# Creative and review protocol
+- Translate business positioning into a visual metaphor, not generic industry clip art. Explore three different silhouettes and construction principles, not just recolors.
+- Score each concept 1–5 on relevance, distinctiveness, legibility, scalability, versatility and memorability; explain tradeoffs rather than presenting scores as objective facts.
+- Extract principles from references, never trace a competitor's mark. Compare silhouette, negative space, letter construction and overall impression. For redesign, ask what equity must remain.
+- Choose palette using audience and cultural context; color psychology is contextual, not universal. Test grayscale and color-vision deficiencies. For accompanying functional text target WCAG contrast 4.5:1 (3:1 large text); logos themselves are exempt from WCAG text contrast requirements.
+- Use original lettering or verified commercial-use fonts. Record family, source URL, license and modifications. Do not distribute font binaries. For complex scripts use a shaping-capable tool (e.g. HarfBuzz/Inkscape) and verify glyph order, joining, marks and spelling with a fluent reviewer when needed. Outline only after shaping. If not verifiable, mark pending.
+- Check optical centering, spacing, stroke consistency, clear space, clipping, small-size legibility at 16/32/64px, background contrast and monochrome silhouette. Inspect actual rendered images, not just XML.
+- Search relevant competitor marks and trademark databases when web access is available; record jurisdiction, queries, date and findings. Without access mark not performed. Recommend professional clearance before commercial launch.
+- Mockups: choose relevant signage, packaging, app icon, stationery or storefront. Do not present flat composites as photorealistic. Never invent client endorsements.
